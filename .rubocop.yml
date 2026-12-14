@@ -9,7 +9,7 @@ AllCops:
   NewCops: enable
   TargetRubyVersion: 3.2
   Exclude:
-    - doc/**/*
+    - docs/**/*
     - pkg/**/*
     - tmp/**/*
     - vendor/**/*

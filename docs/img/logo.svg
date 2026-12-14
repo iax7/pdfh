@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="pdfh">
+  <title>pdfh</title>
+  <defs>
+    <mask id="gap">
+      <rect width="128" height="128" fill="#fff"/>
+      <path d="M52 48h32l20 20v32a10 10 0 0 1-10 10H52a10 10 0 0 1-10-10V58a10 10 0 0 1 10-10z" fill="#000" stroke="#000" stroke-width="12" stroke-linejoin="round"/>
+    </mask>
+    <mask id="lines">
+      <rect width="128" height="128" fill="#fff"/>
+      <g fill="#000">
+        <rect x="56" y="78" width="34" height="8" rx="4"/>
+        <rect x="56" y="92" width="22" height="8" rx="4"/>
+      </g>
+    </mask>
+  </defs>
+  <rect x="24" y="18" width="62" height="84" rx="12" fill="#CC342D" mask="url(#gap)"/>
+  <path d="M52 48h32l20 20v32a10 10 0 0 1-10 10H52a10 10 0 0 1-10-10V58a10 10 0 0 1 10-10z" fill="#CC342D" mask="url(#lines)"/>
+</svg>
